@@ -1,23 +1,23 @@
 # RoadMap
 
 ## MENU GÉNÉRAL :	
-Films
-Séries
-Recherche
+* Films
+* Séries
+* Recherche
 
 ## VUE GÉNÉRALE :
 
-Films : 
+### Films : 
 * les plus populaires
 * les dernières sorties
 * les mieux notés
 
-Séries : 
+### Séries : 
 *les plus populaires
 *les dernières sorties
 *les mieux notés
 
-Display :
+### Display :
 *Mobile et Tablette : affiche du premier résultat de la catégorie avec bandeau nom de la catégorie au bas de l’affiche. Slide vers la droite affiche le film suivant de la catégorie (10 résultats max)
 *Desktop : affichage carroussel => titre de la catégorie et dix éléments cliquables (affiches) à la Netflix : au hover agrandissement  de la zone avec affichage de 30 résultats
 
@@ -83,4 +83,5 @@ Display :
 * Fiche Série
 * Fiche Acteur
 
-Icone en svg
+### NOTES :
+* Icone en svg
