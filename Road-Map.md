@@ -26,8 +26,8 @@ Display :
 * Desktop : meme display que dans vue générale
 
 ## VUE PAR CATEGORIE :
-Mobile et Tablette : meme display que sur l’index
-Desktop : pas de vue
+* Mobile et Tablette : meme display que sur l’index
+* Desktop : pas de vue
 
 ## VUE PAR FICHE FILM / SERIE / ACTEUR :
 * Mobile : background noir / Affichage verticale des informations : affiche, titre… Casting / Filmographie : affichage photo + nom.
