@@ -13,9 +13,9 @@
 * les mieux notés
 
 ### Séries : 
-*les plus populaires
-*les dernières sorties
-*les mieux notés
+* les plus populaires
+* les dernières sorties
+* les mieux notés
 
 ### Display :
 *Mobile et Tablette : affiche du premier résultat de la catégorie avec bandeau nom de la catégorie au bas de l’affiche. Slide vers la droite affiche le film suivant de la catégorie (10 résultats max)
