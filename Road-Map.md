@@ -79,9 +79,9 @@
 * Séries
 * Recherche
 * Pour chaque catégorie : recupérer la liste de toutes les catégories en fonction de son menu (Films, séries), et générer une vue pour chaque catgéorie en fonction de son id et de son nom
-* Fiche Film
-* Fiche Série
-* Fiche Acteur
+* Fiche Film : ajouter les recommandations (films similaires)
+* Fiche Série : ajouter les recommandations (séries similaires) 
+* Fiche Acteur : ajouter filmographies
 
 ### NOTES :
 * Icone en svg
