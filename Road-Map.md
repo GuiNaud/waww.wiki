@@ -15,7 +15,7 @@
 ### Séries : 
 * les plus populaires
 * les mieux notés
-* les prochaines sorties
+* diffusées aujourd'hui
 
 ### Display :
 * Mobile et Tablette : affiche du premier résultat de la catégorie avec bandeau nom de la catégorie au bas de l’affiche. Slide vers la droite affiche le film suivant de la catégorie (10 résultats max)
